@@ -9,11 +9,11 @@ type LogLine = {
 
 const logLines: LogLine[] = [
   { html: '<span class="text-ink-faint">$</span> systemctl status portfolio.service', delay: 0 },
-  { html: '<span class="text-teal">✓</span> feat-system-rpa <span class="text-amber">/connectors</span> ..... running', delay: 300 },
-  { html: '<span class="text-teal">✓</span> stockline-api <span class="text-amber">/express+prisma</span> ..... running', delay: 300 },
-  { html: '<span class="text-teal">✓</span> stockline-web <span class="text-amber">/next14</span> ..... building', delay: 300 },
-  { html: '<span class="text-teal">✓</span> shorturl-service <span class="text-amber">/azure-vm</span> ..... online', delay: 300 },
-  { html: '<span class="text-teal">✓</span> 100xdevs-cohort3 <span class="text-amber">/docker+k8s</span> ..... in progress', delay: 300 },
+  { html: '<span class="text-teal">✓</span> feat-system-api <span class="text-amber">/node+postgres</span> ..... running', delay: 300 },
+  { html: '<span class="text-teal">✓</span> dailycommit <span class="text-amber">/next+web-push</span> ..... online', delay: 300 },
+  { html: '<span class="text-teal">✓</span> harness-cli <span class="text-amber">/mypi+ts</span> ..... active', delay: 300 },
+  { html: '<span class="text-teal">✓</span> shorturl-service <span class="text-amber">/nginx+pm2</span> ..... online', delay: 300 },
+  { html: '<span class="text-teal">✓</span> ci-cd-pipeline <span class="text-amber">/docker+ec2</span> ..... ready', delay: 300 },
   { html: '<span class="text-ink-faint">$</span> uptime: since apr 2026', delay: 400 },
 ];
 

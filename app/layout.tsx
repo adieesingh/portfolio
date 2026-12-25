@@ -17,7 +17,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Adarsh Singh — Backend & Full-Stack Developer",
   description:
-    "Junior Node.js developer at Feat System, Mumbai. Building RPA connectors, SaaS backends, and self-hosted side projects.",
+    "Backend-focused Node.js developer at Feat System, Mumbai. Building REST APIs, PostgreSQL schemas with Prisma, finance-adjacent automation, and self-hosted production apps.",
 };
 
 export default function RootLayout({

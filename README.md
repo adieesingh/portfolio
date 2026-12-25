@@ -12,8 +12,14 @@ Personal portfolio of Adarsh Singh, a Junior Node.js Developer at Feat System in
 
 ## Projects shown on the site
 
-- **Stockline** — multi-tenant inventory SaaS in a Turborepo monorepo (Express, Prisma, PostgreSQL, Next.js). [Source](https://github.com/adieesingh/Multi-Tenant-Inventory-SaaS)
-- **URL Shortener** — self-hosted full-stack app with Next.js, Express, Prisma and Zod, deployed behind Nginx with PM2. [Live](https://shorturlgenerator.adarshdev.pro) · [Source](https://github.com/adieesingh/shortUrl_Monorepo)
+- **DailyCommit** — 30-day study streak & accountability app with online checkout, automatic 90% refund, and timezone-aware web push reminders (Next.js, Web Push, Payments). [Live](https://dailycommit.adarshdev.pro/) · Private repository
+- **Udhaar Saathi** — AI collections agent & dues-backed credit platform for small merchants (Node.js, Groq, Claude API). [Live](https://udhaar-sathi-phi.vercel.app) · [Source](https://github.com/adieesingh/Udhaar-sathi)
+- **Bowl Like Bumrah** — browser-first fast bowling action analyzer using MediaPipe Pose Landmarker (Next.js, TypeScript, Prisma, PostgreSQL). [Live](https://bowl-with-bumrah.vercel.app) · [Source](https://github.com/adieesingh/bowl-with-bumrah)
+- **#MyChaiBreak (Kadak Chai Co.)** — LLM-moderated chai-break story microsite with shareable pages and admin dashboard (Next.js, Prisma, PostgreSQL, Zod, Vitest). [Live](https://kadak.adarshdev.pro) · [Source](https://github.com/adieesingh/kadak-chai)
+- **URL Shortener** — self-hosted full-stack app in a Turborepo monorepo with Next.js, Express, Prisma, PostgreSQL, and Zod, deployed behind Nginx with PM2. [Live](https://shorturlgenerator.adarshdev.pro) · [Source](https://github.com/adieesingh/shortUrl_Monorepo)
+- **Harness** — minimal AI coding-agent harness (`mypi` CLI) in TypeScript supporting Groq, Anthropic, and OpenAI-compatible APIs. [Source](https://github.com/adieesingh/harness)
+
+More builds linked from GitHub: **AI Voice Interview**, **Multi-Tenant Inventory SaaS**, and **Draw**.
 
 ## Tech stack
 
