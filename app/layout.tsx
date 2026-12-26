@@ -22,10 +22,49 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+const SITE_URL = "https://portfolio.adarshdev.pro";
+const SITE_TITLE = "Adarsh Singh — Backend & Full-Stack Developer";
+const SITE_DESCRIPTION =
+  "Backend-focused Node.js developer at Feat System, Mumbai. Building REST APIs, PostgreSQL schemas with Prisma, finance-adjacent automation, and self-hosted production apps.";
+
 export const metadata: Metadata = {
-  title: "Adarsh Singh — Backend & Full-Stack Developer",
-  description:
-    "Backend-focused Node.js developer at Feat System, Mumbai. Building REST APIs, PostgreSQL schemas with Prisma, finance-adjacent automation, and self-hosted production apps.",
+  metadataBase: new URL(SITE_URL),
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    url: SITE_URL,
+    siteName: "Adarsh Singh",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    locale: "en_IN",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        type: "image/png",
+        alt: "Adarsh Singh — Backend & Full-Stack Developer portfolio preview",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    creator: "@AdarshSingh1606",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Adarsh Singh — Backend & Full-Stack Developer portfolio preview",
+      },
+    ],
+  },
 };
 
 const themeInitScript = `
