@@ -151,10 +151,18 @@ export default function Home() {
         {/* Hero */}
         <section className="grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-12 lg:gap-14 items-center pt-12 md:pt-20 pb-16 md:pb-24">
           <div className="animate-fade-up">
-            <p className="inline-flex items-center gap-2 font-mono text-[11.5px] uppercase tracking-[0.12em] text-ink-dim mb-6">
-              <span className="w-1.5 h-1.5 rounded-full bg-live" />
-              Backend &amp; Full-Stack · Mumbai, India
-            </p>
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-2.5 mb-6">
+              <a
+                href="#contact"
+                className="inline-flex items-center gap-2 rounded-full border border-live/30 bg-live/10 px-3 py-1 font-mono text-[11px] font-medium uppercase tracking-[0.1em] text-live hover:border-live/60 transition-colors"
+              >
+                <span className="w-1.5 h-1.5 rounded-full bg-live animate-soft-pulse" />
+                Open to new roles
+              </a>
+              <span className="font-mono text-[11.5px] uppercase tracking-[0.12em] text-ink-dim">
+                Backend &amp; Full-Stack · Mumbai, India
+              </span>
+            </div>
 
             <h1 className="font-serif text-[3.1rem] sm:text-[4rem] md:text-[4.6rem] leading-[1.02] tracking-[-0.02em] text-ink mb-6">
               Adarsh Singh builds backend systems that{" "}
@@ -343,9 +351,9 @@ export default function Home() {
               Let&apos;s build something{" "}
               <span className="italic text-accent">that stays up.</span>
             </h2>
-            <p className="text-[15.5px] text-ink-dim max-w-[46ch] mx-auto mb-9 leading-[1.65]">
-              Open to backend and full-stack roles — reach out if something here
-              looks like a fit.
+            <p className="text-[15.5px] text-ink-dim max-w-[50ch] mx-auto mb-9 leading-[1.65]">
+              Currently looking for a new backend or full-stack role. If
+              you&apos;re hiring and something here looks like a fit, reach out.
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-3.5 mb-8">
