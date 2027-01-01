@@ -43,7 +43,8 @@ export const metadata: Metadata = {
     locale: "en_IN",
     images: [
       {
-        url: "/og-image.png",
+        url: `${SITE_URL}/og-image.png`,
+        secureUrl: `${SITE_URL}/og-image.png`,
         width: 1200,
         height: 630,
         type: "image/png",
@@ -58,7 +59,7 @@ export const metadata: Metadata = {
     creator: "@AdarshSingh1606",
     images: [
       {
-        url: "/og-image.png",
+        url: `${SITE_URL}/og-image.png`,
         width: 1200,
         height: 630,
         alt: "Adarsh Singh — Backend & Full-Stack Developer portfolio preview",
